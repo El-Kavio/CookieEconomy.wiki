@@ -1,0 +1,11 @@
+<h1 align="center">CookieEconomy Wiki</h1>
+<p align="center">
+ <img src="https://i.imgur.com/HkwgK3Y.png" width="60%">
+</p>
+
+# Table of contents
+
+### Main
+* [GUIs](../wiki/GUIs)
+* [Trigger commands](../wiki/Trigger-commands)
+
