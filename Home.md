@@ -11,5 +11,6 @@
 * [Transactions](../wiki/Transactions)
 
 ### Troubleshoot
-* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot)
+* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot/#trigger-not-working)
+* [`/trigger Work_CE` not working anymore](../wiki/Troubleshoot/#triggered-work-too-much)
 
