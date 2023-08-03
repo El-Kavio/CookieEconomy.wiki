@@ -3,8 +3,8 @@
 > **If your problem is not listed below [open an issue](../issues)**
 
 ### Troubleshoot
-* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot/#trigger-not-working)
-* [`/trigger Work_CE` not working anymore](../wiki/Troubleshoot/#triggered-work-too-much)
+* [`/trigger <arg>_CE` not working](../Troubleshoot/#trigger-not-working)
+* [`/trigger Work_CE` not working anymore](../Troubleshoot/#triggered-work-too-much)
 ***
 
 ## Trigger not working
