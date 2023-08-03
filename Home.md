@@ -1,6 +1,6 @@
 <h1 align="center">CookieEconomy Wiki</h1>
 <p align="center">
- <img src="https://i.imgur.com/HkwgK3Y.png" width="60%">
+ <img src="https://github.com/El-Kavio/CookieEconomy/assets/140896938/7f99a134-4b16-4700-bb9c-6aa80a2d4bb1">
 </p>
 
 # Table of contents
