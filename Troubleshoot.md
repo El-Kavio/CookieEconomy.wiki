@@ -4,7 +4,7 @@
 
 ### Troubleshoot
 * [`/trigger <arg>_CE` not working](../wiki/Troubleshoot/#trigger-not-working)
-
+* [`/trigger Work_CE` not working anymore](../wiki/Troubleshoot/#triggered-work-too-much)
 ***
 
 ## Trigger not working
@@ -19,3 +19,20 @@ Probable cause: You did `/trigger <arg>_CE set <amount>` instead of `/trigger <a
 ### How to fix
 
 Try doing `/trigger <arg>_CE set 0` and your `/trigger <arg>_CE` should work, if not [open an issue](../issues).
+
+***
+
+## Triggered Work to much
+
+`/trigger Work_CE` not working anymore
+
+Probable cause: You did `/trigger Work_CE` thrice or more in the same hour interval.
+> Reminder: Once you did `/trigger Work_CE` you have to wait an hour to get your Cookie money.
+
+### How to fix
+
+Try doing `/trigger Work_CE set 0` and make an OP do `/tag <player> remove working`
+> Don't do `/trigger Work_CE` thrice or more in the same hour interval next time.<br>
+> If you did the command twice in the same hour interval, it's ok there is a security for this case.
+
+
