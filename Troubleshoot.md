@@ -1,10 +1,10 @@
-[[Home]](../wiki)
+[[Home]](https://github.com/El-Kavio/CookieEconomy/wiki)
 
-> **If your problem is not listed below [open an issue](../issues)**
+> **If your problem is not listed below [open an issue](https://github.com/El-Kavio/CookieEconomy/issues)**
 
 ### Troubleshoot
-* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot/#trigger-not-working)
-* [`/trigger Work_CE` not working anymore](../wiki/Troubleshoot/#triggered-work-too-much)
+* [`/trigger <arg>_CE` not working](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#trigger-not-working)
+* [`/trigger Work_CE` not working anymore](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#triggered-work-too-much)
 ***
 
 ## Trigger not working
@@ -14,11 +14,11 @@
 Probable cause: You did `/trigger <arg>_CE set <amount>` instead of `/trigger <arg>_CE`
 > Reminder: only use `/trigger <arg>_CE set <amount>` with `<arg>` being `Bet`
 
-**Look at the list of [trigger commands](../wiki/trigger-commands) to see if it has no relation with time.**
+**Look at the list of [trigger commands](https://github.com/El-Kavio/CookieEconomy/wiki/trigger-commands) to see if it has no relation with time.**
 
 ### How to fix
 
-Try doing `/trigger <arg>_CE set 0` and your `/trigger <arg>_CE` should work, if not [open an issue](../issues).
+Try doing `/trigger <arg>_CE set 0` and your `/trigger <arg>_CE` should work, if not [open an issue](https://github.com/El-Kavio/CookieEconomy/issues).
 
 ***
 
