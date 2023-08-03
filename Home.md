@@ -8,6 +8,7 @@
 ### Main
 * [GUIs](../wiki/GUIs)
 * [Trigger commands](../wiki/Trigger-commands)
+* [Transactions](../wiki/Transactions)
 
 ### Troubleshoot
 * [`/trigger <arg>_CE` not working](../wiki/Troubleshoot)
