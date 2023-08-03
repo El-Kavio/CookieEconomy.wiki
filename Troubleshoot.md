@@ -22,7 +22,7 @@ Try doing `/trigger <arg>_CE set 0` and your `/trigger <arg>_CE` should work, if
 
 ***
 
-## Triggered Work to much
+## Triggered Work too much
 
 `/trigger Work_CE` not working anymore
 
