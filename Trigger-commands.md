@@ -37,7 +37,7 @@ Opens the [withdraw GUI](../GUIs/#withdraw).
 `/trigger Work_CE`
 
 Gives you between 50🍪 and 450🍪 in a real-time hour.
-> **DON'T DO THIS COMMAND TWICE OR MORE IN THE SAME HOUR INTERVAL**, if you did check the [troubleshoot page](../troubleshoot/#triggered-work-too-much).
+> **DON'T DO THIS COMMAND TWICE OR MORE IN THE SAME HOUR INTERVAL**, if you did check the [troubleshoot page](../wiki/troubleshoot/#triggered-work-too-much).
 
 ***
 
