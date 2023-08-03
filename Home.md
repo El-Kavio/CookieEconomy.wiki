@@ -9,3 +9,6 @@
 * [GUIs](../wiki/GUIs)
 * [Trigger commands](../wiki/Trigger-commands)
 
+### Troubleshoot
+* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot)
+
