@@ -6,11 +6,11 @@
 # Table of contents
 
 ### Main
-* [GUIs](../wiki/GUIs)
-* [Trigger commands](../wiki/Trigger-commands)
-* [Transactions](../wiki/Transactions)
+* [GUIs](https://github.com/El-Kavio/CookieEconomy/wiki/GUIs)
+* [Trigger commands](https://github.com/El-Kavio/CookieEconomy/wiki/Trigger-commands)
+* [Transactions](https://github.com/El-Kavio/CookieEconomy/wiki/Transactions)
 
 ### Troubleshoot
-* [`/trigger <arg>_CE` not working](../wiki/Troubleshoot/#trigger-not-working)
-* [`/trigger Work_CE` not working anymore](../wiki/Troubleshoot/#triggered-work-too-much)
+* [`/trigger <arg>_CE` not working](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#trigger-not-working)
+* [`/trigger Work_CE` not working anymore](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#triggered-work-too-much)
 
