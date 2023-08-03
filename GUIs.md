@@ -1,4 +1,4 @@
-[[Home]](https://github.com/El-Kavio/CookieEconomy/wiki)
+[[Home]](..)
 
 ### GUIs
 * [Info](#info)
