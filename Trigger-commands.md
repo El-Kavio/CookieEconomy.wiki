@@ -1,4 +1,4 @@
-[[Home]](../wiki)
+[[Home]](..)
 
 ### Trigger commands
 * [Documentation/Wiki](#documentationwiki)
@@ -15,22 +15,22 @@
 ## Documentation/Wiki
 `/trigger Documentation_CE` or `/trigger Wiki_CE`
 
-Gives a link leading to the [Wiki home page](../wiki).
+Gives a link leading to the [Wiki home page](..).
 
 ***
 
 ## Info
 `/trigger Info_CE`
 
-Opens the [info GUI](../wiki/GUIs/#info).
+Opens the [info GUI](../GUIs/#info).
 
 ***
 
 ## Withdraw
 `/trigger Withdraw_CE`
 
-Opens the [withdraw GUI](../wiki/GUIs/#withdraw).
-
+Opens the [withdraw GUI](../GUIs/#withdraw).
+> Related to [Deposit](../Transactions/#deposit)
 ***
 
 ## Work
