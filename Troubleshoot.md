@@ -2,7 +2,7 @@
 
 > **If your problem is not listed below [open an issue](https://github.com/El-Kavio/CookieEconomy/issues)**
 
-### Troubleshoot
+### Table of contents
 * [`/trigger <arg>_CE` not working](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#trigger-not-working)
 * [`/trigger Work_CE` not working anymore](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#triggered-work-too-much)
 ***
