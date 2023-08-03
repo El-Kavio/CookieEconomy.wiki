@@ -14,7 +14,7 @@
 Probable cause: You did `/trigger <arg>_CE set <amount>` instead of `/trigger <arg>_CE`
 > Reminder: only use `/trigger <arg>_CE set <amount>` with `<arg>` being `Bet`
 
-> **Look at the list of [trigger commands](../wiki/trigger-commands) to see if it has no relation with time.**
+**Look at the list of [trigger commands](../wiki/trigger-commands) to see if it has no relation with time.**
 
 ### How to fix
 
