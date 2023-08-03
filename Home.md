@@ -11,7 +11,5 @@
 * [Transactions](https://github.com/El-Kavio/CookieEconomy/wiki/Transactions)
 
 ### Troubleshoot
-* [Table of contents](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot)<br><br>
-* [`/trigger <arg>_CE` not working](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#trigger-not-working)
-* [`/trigger Work_CE` not working anymore](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot/#triggered-work-too-much)
+* [Table of contents](https://github.com/El-Kavio/CookieEconomy/wiki/Troubleshoot)
 
